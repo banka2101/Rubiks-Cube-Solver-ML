@@ -1,0 +1,13 @@
+# X-AnyLabeling 导出 YOLO-Pose 时上传这个文件。
+# 列表顺序就是 YOLO 标签中的关键点顺序，不能随意修改。
+classes:
+  face_2x2:
+    - top_left
+    - top_right
+    - bottom_right
+    - bottom_left
+  face_3x3:
+    - top_left
+    - top_right
+    - bottom_right
+    - bottom_left

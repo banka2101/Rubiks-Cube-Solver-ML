@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方块向导 · 本地魔方助手</title><link rel="stylesheet" href="style.css">
+<header><strong><i></i> 方块向导</strong><small id="device">正在连接本机</small></header>
+<main><section id="capture">
+<div class="row"><h1>拍下魔方的六面</h1><div class="switch"><button id="two" class="on">二阶</button><button id="three">三阶</button></div></div>
+<div class="layout">
+<article class="dark"><div class="row"><b id="which"></b><button id="again">↻ 重播</button></div>
+<canvas id="guide" width="760" height="540"></canvas>
+<p id="hint"></p><div class="row"><button id="prev">‹ 上一面</button><button id="next">下一面 ›</button></div></article>
+<article><div class="row"><b id="count"></b><button id="clear">重新开始</button></div>
+<div id="faces"></div>
+<div class="row uploads"><button id="batch">选择六张照片</button><button id="folder">导入文件夹</button></div>
+<p>按前、右、后、左、上、下拍摄。文件名用 1–6、前右后左上下或 F R B L U D，其他文件按名称自然排序。</p>
+<p>点击虚线框上传。识别后点色块改色，↻ 顺时针旋转照片。</p>
+<div id="msg" role="status"></div>
+<button id="solve" class="primary">开始还原 →</button>
+<button id="demo">没有照片？试用打乱示例</button></article>
+</div></section>
+<section id="player" hidden><div class="row"><h1 id="step"></h1><button id="back">返回检查六面</button></div>
+<article class="dark"><canvas id="view" width="1400" height="760"></canvas><progress id="progress"></progress>
+<div class="row controls"><button id="undo">上一步</button><button id="repeat">↻ 重播本步</button><button id="play">连续播放</button><button class="primary" id="advance">下一步 ›</button></div></article>
+<p>保持第一张照片朝前，顶面朝上。小图从背后下方看同一个魔方。亮边标出即将转动的一层。</p></section>
+<footer>本机识别 · 上传内容仅在内存处理 <label><input type="checkbox" id="voice"> 电脑语音提示</label></footer>
+<input hidden type="file" id="single" accept="image/*"><input hidden type="file" multiple id="multi" accept="image/*"><input hidden type="file" webkitdirectory multiple id="dir">
+<dialog id="picker"><b>选择实际颜色</b><div id="swatches"></div><button onclick="this.parentNode.close()">取消</button></dialog>
+</main><script src="app.js"></script></html>

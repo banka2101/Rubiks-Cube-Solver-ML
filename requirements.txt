@@ -1,0 +1,7 @@
+# Install the PyTorch/torchvision CPU or CUDA pair first, as shown in the README.
+torch==2.11.0
+torchvision==0.26.0
+ultralytics==8.4.155
+numpy==2.4.6
+opencv-python==5.0.0.93
+Pillow==12.3.0
